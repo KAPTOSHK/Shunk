@@ -1,0 +1,6 @@
+# ninja log v7
+3	56	8176573476490703	CMakeFiles/ShunkApp.dir/main.cpp.obj	814aed47d7bd39dc
+7	568	8176573476514885	CMakeFiles/ShunkApp.dir/Shunk.cpp.obj	a0a27ce758e66341
+569	689	8176573482153781	ShunkApp.exe	c9e510321c18d4bc
+7	229	8176587743175651	CMakeFiles/Example.dir/main.cpp.obj	b4d3fafe68a54f1f
+10	733	8176587743205546	CMakeFiles/Example.dir/Shunk.cpp.obj	181b443601dd7436

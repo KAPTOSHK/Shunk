@@ -1,6 +1,11 @@
 #ifndef SHUNK_HPP
 #define SHUNK_HPP
 
+#include <vector>
+#include <string>
+
+std::vector<std::string> objectList;
+
 namespace Shunk {
 
     struct WindowDesc {
@@ -12,18 +17,15 @@ namespace Shunk {
     using DrawCallback = void(*)();
 
 	bool pollEvents();
-    // --- жизненный цикл ---
-    bool init(const WindowDesc& desc);   // создаёт окно, GL-контекст, настраивает GL
-    void shutdown();                     // освобождает ВСЁ, что создал init
+
+    bool init(const WindowDesc& desc);
+    void shutdown();
     bool windowIsOpen();
 
-    // --- кадр ---
     void beginFrame();
     void endFrame();
-    void setDrawCallback(DrawCallback cb);
 
-    // --- примитивы ---
-    void drawTrianglef(float xpos, float ypos, float zpos, float sizex, float sizey);
+    void drawTriangle(std::string& objectList, float xpos, float ypos, float zpos, float sizex, float sizey);
 }
 
 #endif

@@ -5,11 +5,10 @@ int main() {
 
     while (Shunk::windowIsOpen()) {
         if (!Shunk::pollEvents()) break;
-        Shunk::beginFrame();                                  // clear + reset
-        Shunk::drawTrianglef(0.0f, 0.0f, 0.0f, 0.5f, 0.5f);   // рисуем
+        Shunk::beginFrame();
         Shunk::endFrame();
     }
 
-    Shunk::shutdown();   // выгрузка всего, что создал init
+    Shunk::shutdown();
     return 0;
 }

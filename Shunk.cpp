@@ -20,7 +20,6 @@ namespace Shunk {
     WindowState g_win;
     DrawCallback g_drawCallback = nullptr;
 
-    // ---------- внутренние помощники ----------
     static void initGL() {
         glClearColor(0.0f, 0.0f, 0.0f, 1.0f);
         glClearDepth(1.0);
@@ -86,8 +85,6 @@ namespace Shunk {
         }
         return DefWindowProc(hwnd, uMsg, wParam, lParam);
     }
-
-    // ---------- публичный API ----------
 
     bool init(const WindowDesc& desc) {
         if (g_win.initialized) return true;   // идемпотентность
@@ -177,30 +174,26 @@ namespace Shunk {
 	}
 
     void shutdown() {
-        // 1) GL-контекст (пока окно и DC живы)
         destroyGLContext();
 
-        // 2) окно
         if (g_win.hwnd) {
             DestroyWindow(g_win.hwnd);
             g_win.hwnd = nullptr;
         }
 
-        // 3) класс окна
         if (g_win.hinstance) {
             UnregisterClassA("ShunkOpenGLWindow", g_win.hinstance);
             g_win.hinstance = nullptr;
         }
 
-        // 4) сброс состояния
         g_drawCallback = nullptr;
         g_win.closed = false;
         g_win.initialized = false;
     }
 
-    bool windowIsOpen() { return g_win.initialized && !g_win.closed; }
-
-    void setDrawCallback(DrawCallback cb) { g_drawCallback = cb; }
+    bool windowIsOpen() {
+        return g_win.initialized && !g_win.closed;
+    }
 
     void beginFrame() {
     	// 1. Очищаем буферы (цвет и глубину)
@@ -216,11 +209,11 @@ namespace Shunk {
 	}
 	
 	void endFrame() {
-    	// Показываем то, что нарисовали в заднем буфере (двойная буферизация)
+    	//Показываем то, что нарисовали в заднем буфере (двойная буферизация)
     	SwapBuffers(g_win.hdc);
 	}
 
-    void drawTrianglef(float xpos, float ypos, float zpos, float sizex, float sizey) {
+    void drawTriangle(std::string& objectList, float xpos, float ypos, float zpos, float sizex, float sizey) {
         glBegin(GL_TRIANGLES);
             glVertex3f(xpos,         ypos + sizey, zpos);
             glVertex3f(xpos + sizex, ypos,         zpos);
