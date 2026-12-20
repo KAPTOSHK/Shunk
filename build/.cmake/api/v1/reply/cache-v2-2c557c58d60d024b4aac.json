@@ -55,7 +55,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "c:/Users/User/Documents/Shunk/build"
+			"value" : "c:/Users/User/source/repos/Shunk/build"
 		},
 		{
 			"name" : "CMAKE_CACHE_MAJOR_VERSION",
@@ -455,7 +455,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/Users/User/Documents/Shunk/build/CMakeFiles/pkgRedirects"
+			"value" : "C:/Users/User/source/repos/Shunk/build/CMakeFiles/pkgRedirects"
 		},
 		{
 			"name" : "CMAKE_GENERATOR",
@@ -527,7 +527,7 @@
 				}
 			],
 			"type" : "INTERNAL",
-			"value" : "C:/Users/User/Documents/Shunk"
+			"value" : "C:/Users/User/source/repos/Shunk"
 		},
 		{
 			"name" : "CMAKE_INSTALL_PREFIX",
@@ -539,7 +539,7 @@
 				}
 			],
 			"type" : "PATH",
-			"value" : "C:/Program Files (x86)/ShunkApp"
+			"value" : "C:/Program Files (x86)/Example"
 		},
 		{
 			"name" : "CMAKE_LINKER",
@@ -1199,7 +1199,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/Users/User/Documents/Shunk/build"
+			"value" : "C:/Users/User/source/repos/Shunk/build"
 		},
 		{
 			"name" : "Example_IS_TOP_LEVEL",
@@ -1223,7 +1223,7 @@
 				}
 			],
 			"type" : "STATIC",
-			"value" : "C:/Users/User/Documents/Shunk"
+			"value" : "C:/Users/User/source/repos/Shunk"
 		},
 		{
 			"name" : "FIND_PACKAGE_MESSAGE_DETAILS_OpenGL",
@@ -1268,42 +1268,6 @@
 			],
 			"type" : "STRING",
 			"value" : "glu32"
-		},
-		{
-			"name" : "ShunkApp_BINARY_DIR",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Value Computed by CMake"
-				}
-			],
-			"type" : "STATIC",
-			"value" : "C:/Users/User/Documents/Shunk/build"
-		},
-		{
-			"name" : "ShunkApp_IS_TOP_LEVEL",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Value Computed by CMake"
-				}
-			],
-			"type" : "STATIC",
-			"value" : "ON"
-		},
-		{
-			"name" : "ShunkApp_SOURCE_DIR",
-			"properties" : 
-			[
-				{
-					"name" : "HELPSTRING",
-					"value" : "Value Computed by CMake"
-				}
-			],
-			"type" : "STATIC",
-			"value" : "C:/Users/User/Documents/Shunk"
 		}
 	],
 	"kind" : "cache",

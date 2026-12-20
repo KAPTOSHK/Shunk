@@ -1,14 +1,14 @@
 [
 {
-  "directory": "C:/Users/User/Documents/Shunk/build",
-  "command": "C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\Example.dir\\main.cpp.obj -c C:\\Users\\User\\Documents\\Shunk\\main.cpp",
-  "file": "C:/Users/User/Documents/Shunk/main.cpp",
-  "output": "C:/Users/User/Documents/Shunk/build/CMakeFiles/Example.dir/main.cpp.obj"
+  "directory": "C:/Users/User/source/repos/Shunk/build",
+  "command": "C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\Example.dir\\main.cpp.obj -c C:\\Users\\User\\source\\repos\\Shunk\\main.cpp",
+  "file": "C:/Users/User/source/repos/Shunk/main.cpp",
+  "output": "C:/Users/User/source/repos/Shunk/build/CMakeFiles/Example.dir/main.cpp.obj"
 },
 {
-  "directory": "C:/Users/User/Documents/Shunk/build",
-  "command": "C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\Example.dir\\Shunk.cpp.obj -c C:\\Users\\User\\Documents\\Shunk\\Shunk.cpp",
-  "file": "C:/Users/User/Documents/Shunk/Shunk.cpp",
-  "output": "C:/Users/User/Documents/Shunk/build/CMakeFiles/Example.dir/Shunk.cpp.obj"
+  "directory": "C:/Users/User/source/repos/Shunk/build",
+  "command": "C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe -g -std=gnu++17 -o CMakeFiles\\Example.dir\\Shunk.cpp.obj -c C:\\Users\\User\\source\\repos\\Shunk\\Shunk.cpp",
+  "file": "C:/Users/User/source/repos/Shunk/Shunk.cpp",
+  "output": "C:/Users/User/source/repos/Shunk/build/CMakeFiles/Example.dir/Shunk.cpp.obj"
 }
 ]

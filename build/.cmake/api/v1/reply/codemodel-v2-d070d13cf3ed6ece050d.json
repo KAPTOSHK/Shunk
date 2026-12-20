@@ -76,8 +76,8 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "C:/Users/User/Documents/Shunk/build",
-		"source" : "C:/Users/User/Documents/Shunk"
+		"build" : "C:/Users/User/source/repos/Shunk/build",
+		"source" : "C:/Users/User/source/repos/Shunk"
 	},
 	"version" : 
 	{

@@ -30,6 +30,7 @@ events:
       - "samu"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -68,6 +69,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -137,6 +139,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -198,7 +201,7 @@ events:
       Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.exe"
       
       The CXX compiler identification is GNU, found in:
-        C:/Users/User/Documents/Shunk/build/CMakeFiles/4.3.5/CompilerIdCXX/a.exe
+        C:/Users/User/source/repos/Shunk/build/CMakeFiles/4.3.5/CompilerIdCXX/a.exe
       
   -
     kind: "find-v1"
@@ -221,6 +224,7 @@ events:
       - "ar"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -256,6 +260,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -318,6 +323,7 @@ events:
       - "ranlib"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -353,6 +359,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -415,6 +422,7 @@ events:
       - "strip"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -450,6 +458,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -512,6 +521,7 @@ events:
       - "ld"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -547,6 +557,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -609,6 +620,7 @@ events:
       - "nm"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -644,6 +656,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -706,6 +719,7 @@ events:
       - "objdump"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -741,6 +755,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -803,6 +818,7 @@ events:
       - "objcopy"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -838,6 +854,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -900,6 +917,7 @@ events:
       - "readelf"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -935,6 +953,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -997,6 +1016,7 @@ events:
       - "dlltool"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -1032,6 +1052,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -1094,6 +1115,7 @@ events:
       - "addr2line"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -1129,6 +1151,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -1191,6 +1214,7 @@ events:
       - "tapi"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -1224,6 +1248,9 @@ events:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/tapi.com"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/tapi.exe"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/tapi"
+      - "C:/Program Files/Google/Chrome/Application/tapi.com"
+      - "C:/Program Files/Google/Chrome/Application/tapi.exe"
+      - "C:/Program Files/Google/Chrome/Application/tapi"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/tapi.com"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/tapi.exe"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/tapi"
@@ -1315,6 +1342,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -1380,6 +1408,7 @@ events:
       - "gcc-ar"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -1413,6 +1442,9 @@ events:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar-9.2.com"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar-9.2.exe"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar-9.2"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar-9.2.com"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar-9.2.exe"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar-9.2"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar-9.2.com"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar-9.2.exe"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar-9.2"
@@ -1503,6 +1535,9 @@ events:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar-9.com"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar-9.exe"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar-9"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar-9.com"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar-9.exe"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar-9"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar-9.com"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar-9.exe"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar-9"
@@ -1593,6 +1628,9 @@ events:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar9.com"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar9.exe"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ar9"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar9.com"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar9.exe"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ar9"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar9.com"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar9.exe"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ar9"
@@ -1685,6 +1723,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -1750,6 +1789,7 @@ events:
       - "gcc-ranlib"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -1783,6 +1823,9 @@ events:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib-9.2.com"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib-9.2.exe"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib-9.2"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib-9.2.com"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib-9.2.exe"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib-9.2"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib-9.2.com"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib-9.2.exe"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib-9.2"
@@ -1873,6 +1916,9 @@ events:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib-9.com"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib-9.exe"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib-9"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib-9.com"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib-9.exe"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib-9"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib-9.com"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib-9.exe"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib-9"
@@ -1963,6 +2009,9 @@ events:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib9.com"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib9.exe"
       - "C:/Dev-Cpp/TDM-GCC-64/bin/gcc-ranlib9"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib9.com"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib9.exe"
+      - "C:/Program Files/Google/Chrome/Application/gcc-ranlib9"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib9.com"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib9.exe"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/gcc-ranlib9"
@@ -2055,6 +2104,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -2120,6 +2170,7 @@ events:
       - "windres"
     candidate_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/"
+      - "C:/Program Files/Google/Chrome/Application/"
       - "C:/Program Files/Eclipse Adoptium/jdk-8.0.504.1-hotspot/bin/"
       - "C:/Program Files/Common Files/Oracle/Java/javapath/"
       - "C:/Program Files/Microsoft/jdk-11.0.16.101-hotspot/bin/"
@@ -2158,15 +2209,16 @@ events:
       - "C:/Program Files/CMake/bin/"
       - "C:/Program Files/CMake/sbin/"
       - "C:/Program Files/CMake/"
-      - "C:/Program Files (x86)/ShunkApp/bin/"
-      - "C:/Program Files (x86)/ShunkApp/sbin/"
-      - "C:/Program Files (x86)/ShunkApp/"
+      - "C:/Program Files (x86)/Example/bin/"
+      - "C:/Program Files (x86)/Example/sbin/"
+      - "C:/Program Files (x86)/Example/"
     searched_directories:
       - "C:/Dev-Cpp/TDM-GCC-64/bin/windres.com"
     found: "C:/Dev-Cpp/TDM-GCC-64/bin/windres.exe"
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -2208,12 +2260,12 @@ events:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
         - "C:\\Users\\User\\AppData\\Local\\Unity\\bin"
         - "C:\\i686-elf\\bin"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/ShunkApp"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Example"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
         - "C:/Program Files/CMake"
-        - "C:/Program Files (x86)/ShunkApp"
+        - "C:/Program Files (x86)/Example"
   -
     kind: "try_compile-v1"
     backtrace:
@@ -2223,8 +2275,8 @@ events:
     checks:
       - "Detecting CXX compiler ABI info"
     directories:
-      source: "C:/Users/User/Documents/Shunk/build/CMakeFiles/CMakeScratch/TryCompile-efbnyz"
-      binary: "C:/Users/User/Documents/Shunk/build/CMakeFiles/CMakeScratch/TryCompile-efbnyz"
+      source: "C:/Users/User/source/repos/Shunk/build/CMakeFiles/CMakeScratch/TryCompile-ndl4zt"
+      binary: "C:/Users/User/source/repos/Shunk/build/CMakeFiles/CMakeScratch/TryCompile-ndl4zt"
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -2235,18 +2287,18 @@ events:
       variable: "CMAKE_CXX_ABI_COMPILED"
       cached: true
       stdout: |
-        Change Dir: 'C:/Users/User/Documents/Shunk/build/CMakeFiles/CMakeScratch/TryCompile-efbnyz'
+        Change Dir: 'C:/Users/User/source/repos/Shunk/build/CMakeFiles/CMakeScratch/TryCompile-ndl4zt'
         
-        Run Build Command(s): C:/Dev-Cpp/TDM-GCC-64/bin/ninja.exe -v cmTC_fe782
-        [1/2] C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe   -v -o CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj -c "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp"
+        Run Build Command(s): C:/Dev-Cpp/TDM-GCC-64/bin/ninja.exe -v cmTC_f4e9e
+        [1/2] C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe   -v -o CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj -c "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp"
         Using built-in specs.
         COLLECT_GCC=C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe
         Target: x86_64-w64-mingw32
         Configured with: ../../../src/gcc-git-9.2.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-threads --enable-libstdcxx-time --with-gnu-ld --disable-werror --disable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=http://tdm-gcc.tdragon.net/bugs
         Thread model: posix
         gcc version 9.2.0 (tdm64-1) 
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
-         C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/cc1plus.exe -quiet -v -iprefix C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/ -D_REENTRANT C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj -version -o C:\\Users\\User\\AppData\\Local\\Temp\\ccfdYbSQ.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
+         C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/cc1plus.exe -quiet -v -iprefix C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/ -D_REENTRANT C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj -version -o C:\\Users\\User\\AppData\\Local\\Temp\\ccWTHwmn.s
         GNU C++14 (tdm64-1) version 9.2.0 (x86_64-w64-mingw32)
         	compiled by GNU C version 9.2.0, GMP version 6.1.0, MPFR version 3.1.4, MPC version 1.0.3, isl version isl-0.18-GMP
         
@@ -2273,13 +2325,13 @@ events:
         
         GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
         Compiler executable checksum: 75884ba1d8f1274f120b97d05d513c01
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
-         C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\User\\AppData\\Local\\Temp\\ccfdYbSQ.s
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
+         C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\User\\AppData\\Local\\Temp\\ccWTHwmn.s
         GNU assembler version 2.33.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.33.1
         COMPILER_PATH=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/;C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
-        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe  -v -Wl,-v CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_fe782.exe -Wl,--out-implib,libcmTC_fe782.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64'
+        [2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe  -v -Wl,-v CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_f4e9e.exe -Wl,--out-implib,libcmTC_f4e9e.dll.a -Wl,--major-image-version,0,--minor-image-version,0   && cd ."
         Using built-in specs.
         COLLECT_GCC=C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe
         COLLECT_LTO_WRAPPER=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe
@@ -2289,12 +2341,12 @@ events:
         gcc version 9.2.0 (tdm64-1) 
         COMPILER_PATH=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/;C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/
         LIBRARY_PATH=C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/;C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_fe782.exe' '-mtune=generic' '-march=x86-64'
-         C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/collect2.exe -plugin C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll -plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\ccvxE8kV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -m i386pep --exclude-libs=libpthread.a -Bdynamic -o cmTC_fe782.exe C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0 -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../.. -v CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_fe782.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f4e9e.exe' '-mtune=generic' '-march=x86-64'
+         C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/collect2.exe -plugin C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll -plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\cc89pqds.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -m i386pep --exclude-libs=libpthread.a -Bdynamic -o cmTC_f4e9e.exe C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0 -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../.. -v CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f4e9e.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o
         collect2 version 9.2.0
-        C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll -plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\ccvxE8kV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -m i386pep --exclude-libs=libpthread.a -Bdynamic -o cmTC_fe782.exe C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0 -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../.. -v CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_fe782.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o
+        C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll -plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\cc89pqds.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -m i386pep --exclude-libs=libpthread.a -Bdynamic -o cmTC_f4e9e.exe C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0 -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../.. -v CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f4e9e.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o
         GNU ld (GNU Binutils) 2.33.1
-        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_fe782.exe' '-mtune=generic' '-march=x86-64'
+        COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f4e9e.exe' '-mtune=generic' '-march=x86-64'
         
       exitCode: 0
   -
@@ -2354,6 +2406,7 @@ events:
     search_context:
       ENV{PATH}:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
+        - "C:\\Program Files\\Google\\Chrome\\Application"
         - "C:\\Program Files\\Eclipse Adoptium\\jdk-8.0.504.1-hotspot\\bin"
         - "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath"
         - "C:\\Program Files\\Microsoft\\jdk-11.0.16.101-hotspot\\bin"
@@ -2395,14 +2448,14 @@ events:
         - "C:\\Dev-Cpp\\TDM-GCC-64\\bin"
         - "C:\\Users\\User\\AppData\\Local\\Unity\\bin"
         - "C:\\i686-elf\\bin"
-      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/ShunkApp"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Example"
       CMAKE_SYSTEM_PREFIX_PATH:
         - "C:/Program Files"
         - "C:/Program Files (x86)"
         - "C:/Program Files/CMake"
-        - "C:/Program Files (x86)/ShunkApp"
+        - "C:/Program Files (x86)/Example"
       CMAKE_SYSTEM_LIBRARY_PATH:
-        - "C:/Program Files (x86)/ShunkApp/bin"
+        - "C:/Program Files (x86)/Example/bin"
         - "C:/Program Files/CMake/bin"
         - "/bin"
   -
@@ -2415,18 +2468,18 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
         linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
-        ignore line: [Change Dir: 'C:/Users/User/Documents/Shunk/build/CMakeFiles/CMakeScratch/TryCompile-efbnyz']
+        ignore line: [Change Dir: 'C:/Users/User/source/repos/Shunk/build/CMakeFiles/CMakeScratch/TryCompile-ndl4zt']
         ignore line: []
-        ignore line: [Run Build Command(s): C:/Dev-Cpp/TDM-GCC-64/bin/ninja.exe -v cmTC_fe782]
-        ignore line: [[1/2] C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe   -v -o CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj -c "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp"]
+        ignore line: [Run Build Command(s): C:/Dev-Cpp/TDM-GCC-64/bin/ninja.exe -v cmTC_f4e9e]
+        ignore line: [[1/2] C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe   -v -o CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj -c "C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp"]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe]
         ignore line: [Target: x86_64-w64-mingw32]
         ignore line: [Configured with: ../../../src/gcc-git-9.2.0/configure --build=x86_64-w64-mingw32 --enable-targets=all --enable-languages=ada,c,c++,fortran,lto,objc,obj-c++ --enable-libgomp --enable-lto --enable-graphite --enable-cxx-flags=-DWINPTHREAD_STATIC --disable-build-with-cxx --disable-build-poststage1-with-cxx --enable-libstdcxx-debug --enable-threads=posix --enable-version-specific-runtime-libs --enable-fully-dynamic-string --enable-libstdcxx-threads --enable-libstdcxx-time --with-gnu-ld --disable-werror --disable-nls --disable-win32-registry --enable-large-address-aware --disable-rpath --disable-symvers --prefix=/mingw64tdm --with-local-prefix=/mingw64tdm --with-pkgversion=tdm64-1 --with-bugurl=http://tdm-gcc.tdragon.net/bugs]
         ignore line: [Thread model: posix]
         ignore line: [gcc version 9.2.0 (tdm64-1) ]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
-        ignore line: [ C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/cc1plus.exe -quiet -v -iprefix C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/ -D_REENTRANT C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj -version -o C:\\Users\\User\\AppData\\Local\\Temp\\ccfdYbSQ.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/cc1plus.exe -quiet -v -iprefix C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/ -D_REENTRANT C:/Program Files/CMake/share/cmake-4.3/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpbase CMakeCXXCompilerABI.cpp -mtune=generic -march=x86-64 -auxbase-strip CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj -version -o C:\\Users\\User\\AppData\\Local\\Temp\\ccWTHwmn.s]
         ignore line: [GNU C++14 (tdm64-1) version 9.2.0 (x86_64-w64-mingw32)]
         ignore line: [	compiled by GNU C version 9.2.0  GMP version 6.1.0  MPFR version 3.1.4  MPC version 1.0.3  isl version isl-0.18-GMP]
         ignore line: []
@@ -2453,8 +2506,8 @@ events:
         ignore line: []
         ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
         ignore line: [Compiler executable checksum: 75884ba1d8f1274f120b97d05d513c01]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
-        ignore line: [ C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\User\\AppData\\Local\\Temp\\ccfdYbSQ.s]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [ C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/as.exe -v -o CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj C:\\Users\\User\\AppData\\Local\\Temp\\ccWTHwmn.s]
         ignore line: [GNU assembler version 2.33.1 (x86_64-w64-mingw32) using BFD version (GNU Binutils) 2.33.1]
         ignore line: [COMPILER_PATH=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/]
         ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/]
@@ -2465,8 +2518,8 @@ events:
         ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib/]
         ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
-        ignore line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe  -v -Wl -v CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_fe782.exe -Wl --out-implib libcmTC_fe782.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj' '-c' '-mtune=generic' '-march=x86-64']
+        ignore line: [[2/2] C:\\Windows\\system32\\cmd.exe /C "cd . && C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe  -v -Wl -v CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj -o cmTC_f4e9e.exe -Wl --out-implib libcmTC_f4e9e.dll.a -Wl --major-image-version 0 --minor-image-version 0   && cd ."]
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=C:\\Dev-Cpp\\TDM-GCC-64\\bin\\g++.exe]
         ignore line: [COLLECT_LTO_WRAPPER=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe]
@@ -2483,13 +2536,13 @@ events:
         ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib/]
         ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/]
         ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../]
-        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_fe782.exe' '-mtune=generic' '-march=x86-64']
-        link line: [ C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/collect2.exe -plugin C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll -plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\ccvxE8kV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -m i386pep --exclude-libs=libpthread.a -Bdynamic -o cmTC_fe782.exe C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0 -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../.. -v CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_fe782.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o]
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_f4e9e.exe' '-mtune=generic' '-march=x86-64']
+        link line: [ C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/collect2.exe -plugin C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll -plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\cc89pqds.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -m i386pep --exclude-libs=libpthread.a -Bdynamic -o cmTC_f4e9e.exe C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0 -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../.. -v CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f4e9e.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o]
           arg [C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/collect2.exe] ==> ignore
           arg [-plugin] ==> ignore
           arg [C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll] ==> ignore
           arg [-plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe] ==> ignore
-          arg [-plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\ccvxE8kV.res] ==> ignore
+          arg [-plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\cc89pqds.res] ==> ignore
           arg [-plugin-opt=-pass-through=-lmingw32] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lmoldname] ==> ignore
@@ -2510,7 +2563,7 @@ events:
           arg [--exclude-libs=libpthread.a] ==> ignore
           arg [-Bdynamic] ==> search dynamic
           arg [-o] ==> ignore
-          arg [cmTC_fe782.exe] ==> ignore
+          arg [cmTC_f4e9e.exe] ==> ignore
           arg [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o] ==> obj [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o]
           arg [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o] ==> obj [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o]
           arg [-LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0] ==> dir [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0]
@@ -2520,9 +2573,9 @@ events:
           arg [-LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib] ==> dir [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib]
           arg [-LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../..] ==> dir [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../..]
           arg [-v] ==> ignore
-          arg [CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
+          arg [CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj] ==> ignore
           arg [--out-implib] ==> ignore
-          arg [libcmTC_fe782.dll.a] ==> ignore
+          arg [libcmTC_f4e9e.dll.a] ==> ignore
           arg [--major-image-version] ==> ignore
           arg [0] ==> ignore
           arg [--minor-image-version] ==> ignore
@@ -2548,7 +2601,7 @@ events:
           arg [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o] ==> obj [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o]
           arg [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o] ==> obj [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o]
         ignore line: [collect2 version 9.2.0]
-        ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll -plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\ccvxE8kV.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -m i386pep --exclude-libs=libpthread.a -Bdynamic -o cmTC_fe782.exe C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0 -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../.. -v CMakeFiles/cmTC_fe782.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_fe782.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o]
+        ignore line: [C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe -plugin C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/liblto_plugin-0.dll -plugin-opt=C:/Dev-Cpp/TDM-GCC-64/bin/../libexec/gcc/x86_64-w64-mingw32/9.2.0/lto-wrapper.exe -plugin-opt=-fresolution=C:\\Users\\User\\AppData\\Local\\Temp\\cc89pqds.res -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-ladvapi32 -plugin-opt=-pass-through=-lshell32 -plugin-opt=-pass-through=-luser32 -plugin-opt=-pass-through=-lkernel32 -plugin-opt=-pass-through=-lmingw32 -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lmoldname -plugin-opt=-pass-through=-lmingwex -plugin-opt=-pass-through=-lmsvcrt -m i386pep --exclude-libs=libpthread.a -Bdynamic -o cmTC_f4e9e.exe C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/crt2.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtbegin.o -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0 -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib -LC:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../.. -v CMakeFiles/cmTC_f4e9e.dir/CMakeCXXCompilerABI.cpp.obj --out-implib libcmTC_f4e9e.dll.a --major-image-version 0 --minor-image-version 0 -Bstatic -lstdc++ -Bdynamic -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt -lpthread -ladvapi32 -lshell32 -luser32 -lkernel32 -lmingw32 -lgcc -lmoldname -lmingwex -lmsvcrt C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/../../../../x86_64-w64-mingw32/lib/../lib/default-manifest.o C:/Dev-Cpp/TDM-GCC-64/bin/../lib/gcc/x86_64-w64-mingw32/9.2.0/crtend.o]
         linker tool for 'CXX': C:/Dev-Cpp/TDM-GCC-64/x86_64-w64-mingw32/bin/ld.exe
         search lib [SEARCH_STATIC:stdc++] ==> [C:/Dev-Cpp/TDM-GCC-64/lib/gcc/x86_64-w64-mingw32/9.2.0/libstdc++.a]
         remove lib [msvcrt]

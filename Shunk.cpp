@@ -1,8 +1,11 @@
 #include "Shunk.hpp"
 #include <windows.h>
 #include <GL/gl.h>
+#include <algorithm>
 
 namespace Shunk {
+    
+    static std::vector<Object> sceneObjects;
 
     struct WindowState {
         HWND hwnd = nullptr;
@@ -14,7 +17,7 @@ namespace Shunk {
         int bits = 32;
         bool fullscreen = false;
         bool closed = false;
-        bool initialized = false;   // <-- защита от двойного init/shutdown
+        bool initialized = false;
     };
 
     WindowState g_win;
@@ -196,16 +199,9 @@ namespace Shunk {
     }
 
     void beginFrame() {
-    	// 1. Очищаем буферы (цвет и глубину)
     	glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT);
-    	
-    	// 2. Сбрасываем матрицу вида (модельную), чтобы трансформации 
-    	//    из прошлого кадра (например, glRotatef) не накапливались.
     	glMatrixMode(GL_MODELVIEW);
     	glLoadIdentity();
-    	
-    	// 3. (Опционально) Если вы используете камеру — здесь задаются 
-    	//    gluLookAt() или glTranslatef() для сдвига мира.
 	}
 	
 	void endFrame() {
@@ -213,11 +209,11 @@ namespace Shunk {
     	SwapBuffers(g_win.hdc);
 	}
 
-    void drawTriangle(std::string& objectList, float xpos, float ypos, float zpos, float sizex, float sizey) {
-        glBegin(GL_TRIANGLES);
-            glVertex3f(xpos,         ypos + sizey, zpos);
-            glVertex3f(xpos + sizex, ypos,         zpos);
-            glVertex3f(xpos - sizex, ypos,         zpos);
+    void draw(const Triangle& name) {
+        glBegin();
+            glVertex3f(Triangle.x, y, z);
+            glVertex3f(x, y, z);
+            glVertex3f(x, y, z);
         glEnd();
     }
 }

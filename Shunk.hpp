@@ -4,8 +4,6 @@
 #include <vector>
 #include <string>
 
-std::vector<std::string> objectList;
-
 namespace Shunk {
 
     struct WindowDesc {
@@ -14,7 +12,15 @@ namespace Shunk {
         const char* title;
     };
 
-    using DrawCallback = void(*)();
+    struct Triangle {
+        std::string name;
+        float x, y, z, sizeX, sizeY;
+    };
+
+    struct Quad {
+        std::string name;
+        float x, y, z, sizeX, sizeY;
+    };
 
 	bool pollEvents();
 
@@ -25,7 +31,8 @@ namespace Shunk {
     void beginFrame();
     void endFrame();
 
-    void drawTriangle(std::string& objectList, float xpos, float ypos, float zpos, float sizex, float sizey);
+    void draw(const Triangle& name);
+    void draw(const Quad& name);
 }
 
 #endif
